@@ -29,6 +29,23 @@
         "Rust",
         "Shell"
       ]
+    },
+    {
+      "weekOf": "2026-11-23",
+      "capturedAt": "2026-11-23T09:01:25.186Z",
+      "publicRepos": 13,
+      "stars": 6,
+      "forks": 0,
+      "followers": 1,
+      "languages": [
+        "Dart",
+        "Go",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "Shell",
+        "Zig"
+      ]
     }
   ]
 }
