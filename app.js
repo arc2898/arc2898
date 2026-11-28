@@ -27,7 +27,11 @@ const SCREENSHOTS = [
   ["FT-music — Player","ft-player","https://raw.githubusercontent.com/arc2898/Android/main/FT-music/app/assets/docs/playerview.png"],
   ["FT-music — Playlist","ft-playlist","https://raw.githubusercontent.com/arc2898/Android/main/FT-music/app/assets/docs/playlistview.png"],
   ["FT-music — Artist","ft-artist","https://raw.githubusercontent.com/arc2898/Android/main/FT-music/app/assets/docs/artistview.png"],
-  ["FT-music — Lyrics","ft-lyrics","https://raw.githubusercontent.com/arc2898/Android/main/FT-music/app/assets/docs/lyricsview1.png"]
+  ["FT-music — Lyrics","ft-lyrics","https://raw.githubusercontent.com/arc2898/Android/main/FT-music/app/assets/docs/lyricsview1.png"],
+  ["HostPanel — Overview","hostpanel-overview","https://raw.githubusercontent.com/arc2898/host-panel/main/docs/assets/overview.png"],
+  ["HostPanel — File manager","hostpanel-files","https://raw.githubusercontent.com/arc2898/host-panel/main/docs/assets/file-manager.png"],
+  ["HostPanel — Terminal","hostpanel-terminal","https://raw.githubusercontent.com/arc2898/host-panel/main/docs/assets/terminal.png"],
+  ["HostPanel — Media studio","hostpanel-media","https://raw.githubusercontent.com/arc2898/host-panel/main/docs/assets/media-studio.png"]
 ];
 const PROJECTS = [
   ["Universal Package Manager","One Go interface for common package-management workflows across operating systems. Safer validation, predictable execution and automated cross-platform checks.","arc2898/Universal-Package-Manager"],
@@ -36,11 +40,11 @@ const PROJECTS = [
   ["Termimg / Linux","Terminal-based image and video playback experiments and Linux tooling.","arc2898/Linux"]
 ];
 const MILESTONES = [
-  ["01","Universal Package Manager","A Go CLI that brings multiple package managers behind one consistent interface, with validation and safer command behaviour."],
-  ["02","Security hardening","Hardened upload handling, ZIP extraction, path validation, WebSocket origin checks and process controls in the self-hosted dashboard."],
-  ["03","Cross-platform checks","Expanded automated tests, static analysis and build verification across Linux, macOS and Windows."],
-  ["04","Windows interface experiments","Exploring a useful dynamic-island experience with WinIsland."],
-  ["05","Systems curiosity","Working across Android, Windows and Linux, including low-level and operating-system projects."]
+  ["01","Bootsplash Studio","Built an offline visual editor that exports native Plymouth themes with installer and uninstall packages."],
+  ["02","FT-music Preview 1.1.1","Published updated Android APK and Linux desktop package from the standalone FT-music repository."],
+  ["03","HostPanel","Expanded a self-hosted server workspace with hardware metrics, file management, terminal and private media."],
+  ["04","ALLES","Developed a Linux desktop assistant that can inspect the screen, control input and work with files and commands."],
+  ["05","UFS","Continued an experimental Zig filesystem project; still not production-ready and not intended for important data."]
 ];
 const esc = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
 const fmt = value => Number(value||0).toLocaleString("en-US");
@@ -166,7 +170,7 @@ function stackBody(){
   return '<div class="stack-grid" id="stack-grid"><div class="data-empty">Reading language metadata…</div></div><p class="hero-tag" style="margin-top:17px">LANGUAGE COUNTS REFLECT PUBLIC REPOSITORIES, NOT SKILL RATINGS.</p>';
 }
 function nowBody(){
-  return '<div class="live-layout"><article class="surface feed-panel"><h3 class="panel-title">Recent public activity <span class="live-badge"><i class="tick-dot"></i> LIVE FEED</span></h3><div id="activity-list"><div class="data-empty">Waiting for public GitHub events…</div></div></article><article class="surface feed-panel"><h3 class="panel-title">What is going on <span class="live-badge">CURRENT FOCUS</span></h3><div class="focus-item"><span class="focus-icon">◈</span><div><b>Building useful software</b><p>Working across CLI utilities, desktop interfaces, Android apps and systems experiments.</p></div></div><div class="focus-item"><span class="focus-icon">◈</span><div><b>Exploring the lower layers</b><p>Operating systems, developer tooling, Linux workflows and the details beneath the interface.</p></div></div><div class="focus-item"><span class="focus-icon">◈</span><div><b>Latest data sync</b><p id="last-sync">Waiting for GitHub…</p></div></div></article></div>';
+  return '<div class="live-layout"><article class="surface feed-panel"><h3 class="panel-title">Recent public activity <span class="live-badge"><i class="tick-dot"></i> LIVE FEED</span></h3><div id="activity-list"><div class="data-empty">Waiting for public GitHub events…</div></div></article><article class="surface feed-panel"><h3 class="panel-title">What is going on <span class="live-badge">CURRENT FOCUS</span></h3><div class="focus-item"><span class="focus-icon">◈</span><div><b>Desktop & server tools</b><p>Building ALLES, HostPanel and Bootsplash Studio for Linux and self-hosted workflows.</p></div></div><div class="focus-item"><span class="focus-icon">◈</span><div><b>Apps & systems</b><p>Maintaining FT-music, expanding cross-platform utilities and exploring filesystems with UFS.</p></div></div><div class="focus-item"><span class="focus-icon">◈</span><div><b>Latest data sync</b><p id="last-sync">Waiting for GitHub…</p></div></div></article></div>';
 }
 function doneBody(theme){
   return '<div class="done-grid">'+MILESTONES.map((p,i)=>'<article class="surface done-card"><span class="done-no">'+p[0]+' / '+(i+1===5?"ONGOING":"SHIPPED WORK")+'</span><h3>'+p[1]+'</h3><p>'+p[2]+'</p></article>').join("")+'</div>';
