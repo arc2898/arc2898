@@ -46,6 +46,23 @@
         "Shell",
         "Zig"
       ]
+    },
+    {
+      "weekOf": "2026-11-30",
+      "capturedAt": "2026-11-30T09:50:45.889Z",
+      "publicRepos": 14,
+      "stars": 6,
+      "forks": 0,
+      "followers": 1,
+      "languages": [
+        "Go",
+        "JavaScript",
+        "Kotlin",
+        "Python",
+        "Rust",
+        "Shell",
+        "Zig"
+      ]
     }
   ]
 }
