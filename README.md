@@ -1,7 +1,7 @@
 <div align="center">
 
-# 
-[ARC](https://arc2898.github.io/arc2898/).
+#
+<img src="https://avatars.githubusercontent.com/u/329584786?v=4" width="128" height="128" />
 
 **Software Developer | Systems Enthusiast | CS Student**
 
@@ -11,24 +11,6 @@ Building software, exploring systems, and turning ideas into working tools.
 
 <br>
 
-</div>
-
----
-
-<div align="center">
-<pre>
-                 +++++++++                 
-                +++++++++++                
-               +++++++++++++               
-                       ++++++              
-             ....       ++++++             
-            ......       ++++++            
-           ...... ---++++ ++++++           
-          .....- -----+-   ++++++          
-         -....- -----.      -+++++         
-        ......               ---+++        
-.....                   --+++
-</pre>
 </div>
 
 I'm an independent developer interested in software engineering beyond the surface level.
@@ -45,44 +27,6 @@ I enjoy working across different layers of software, from command-line utilities
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### Universal Package Manager
-
-[↗ Repository](https://github.com/arc2898/Universal-Package-Manager)
-
-A Go-based CLI that unifies common package-management operations behind one interface.
-
-**Engineering focus**
-- Input validation
-- Package operations
-- Cross-platform builds
-- Automated testing
-- Safer installer behavior
-
-`GO` `CLI` `CROSS-PLATFORM`
-
-</td>
-<td width="50%" valign="top">
-
-### Self-Hosted Server Dashboard
-
-[↗ Repository](https://github.com/arc2898/selfhost-dashboard)
-
-A browser-based dashboard for managing and monitoring a self-hosted server.
-
-**Engineering focus**
-- System monitoring
-- File management
-- Media streaming
-- Browser terminal
-- Security hardening
-
-`NODE.JS` `SELF-HOSTED` `SECURITY`
-
-</td>
-</tr>
-</table>
-
 ## Technical Interests
 
 ### Programming Languages
@@ -109,19 +53,20 @@ A browser-based dashboard for managing and monitoring a self-hosted server.
 <img src="https://skillicons.dev/icons?i=linux,debian,arch,redhat,windows,apple" />
 </div>
 
+---
+
 ## GitHub Activity
 
 <div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arc2898&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook,Roff" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=arc2898&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook,Roff" />
 
-  <img src="https://github-readme-stats.vercel.app/api/?username=arc2898&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" />
-</p>
+  <img src="https://github-stats-extended.vercel.app/api/?username=arc2898&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" />
 
-<img src="https://streak-stats.demolab.com?user=arc2898&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=arc2898&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
 </div>
+
 
 ---
 
